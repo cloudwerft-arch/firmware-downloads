@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "product": "KNX-Light",
+  "chip": "esp32c3",
+  "layout": "tasmota-4mb-v1",
+  "latest": "0.3.23",
+  "releases": [
+    {
+      "version": "0.3.23",
+      "notes": "Gemeinsame GitHub-Firmware-Ablage mit passender ZIP-Medientyppruefung; schwarze Lampenkontur als Browsericon. Direkter Umstieg aus 0.3.21. Alle bisherigen Funktionen bleiben enthalten.",
+      "images": {
+        "APP-ONLY": {
+          "url": "https://cloudwerft-arch.github.io/firmware-downloads/knx-light/releases/0.3.23/KNX-Light-v0.3.23-ESP32C3-APP-ONLY.bin",
+          "bytes": 1401232,
+          "sha256": "76f8863be69f50fbbd7122e63e889e07bc4176ce3695738156eeaff1e193aa5d"
+        },
+        "RECOVERY": {
+          "url": "https://cloudwerft-arch.github.io/firmware-downloads/knx-light/releases/0.3.23/KNX-Light-v0.3.23-ESP32C3-RECOVERY.bin",
+          "bytes": 747264,
+          "sha256": "a72419bb806c904193dcc1456b2bf505320605ea371ac6bfdf6c825327b81135"
+        }
+      },
+      "zip": "https://cloudwerft-arch.github.io/firmware-downloads/knx-light/releases/0.3.23/KNX-Light-v0.3.23-ESP32C3-WEB-UPDATE.zip",
+      "zip_bytes": 2153260,
+      "zip_sha256": "e52bcb24f03af1460f829e5ea8e36ddc2cb5020ff0f0fa15221999b9733abc5a"
+    }
+  ]
+}
