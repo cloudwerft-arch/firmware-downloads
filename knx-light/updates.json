@@ -3,8 +3,27 @@
   "product": "KNX-Light",
   "chip": "esp32c3",
   "layout": "tasmota-4mb-v1",
-  "latest": "0.3.25",
+  "latest": "0.3.26",
   "releases": [
+    {
+      "version": "0.3.26",
+      "notes": "Status LED: eigener Schiebeschalter im LED-Reiter, schaltet sofort und speichert die Stellung. Fuer IoTorero GPIO8 erst nach ausdruecklicher Bedienung.",
+      "images": {
+        "APP-ONLY": {
+          "url": "https://cloudwerft-arch.github.io/firmware-downloads/knx-light/releases/0.3.26/KNX-Light-v0.3.26-ESP32C3-APP-ONLY.bin",
+          "bytes": 1423856,
+          "sha256": "9a8298e9df2ce408d385c71f68264234a92ed5c1546957e623cdbca7fbdec80d"
+        },
+        "RECOVERY": {
+          "url": "https://cloudwerft-arch.github.io/firmware-downloads/knx-light/releases/0.3.26/KNX-Light-v0.3.26-ESP32C3-RECOVERY.bin",
+          "bytes": 747264,
+          "sha256": "1500d6964150d430f108f59c8b4800afd8d76a0863a226504f61122f85bddba9"
+        }
+      },
+      "zip": "https://cloudwerft-arch.github.io/firmware-downloads/knx-light/releases/0.3.26/KNX-Light-v0.3.26-ESP32C3-WEB-UPDATE.zip",
+      "zip_bytes": 2175884,
+      "zip_sha256": "4189638c002ac4de6446dcc8d46e1216551fa58afcb414dad79eb41346e4e8fe"
+    },
     {
       "version": "0.3.25",
       "notes": "IoTorero: wieder Arduino-LEDC fuer Active-high-PWM. GPIO8 bleibt unberuehrt, auch bei bereits gespeicherten Profilen aus 0.3.24.",
