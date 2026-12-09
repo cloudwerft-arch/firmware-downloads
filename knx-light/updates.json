@@ -3,8 +3,27 @@
   "product": "KNX-Light",
   "chip": "esp32c3",
   "layout": "tasmota-4mb-v1",
-  "latest": "0.3.23",
+  "latest": "0.3.24",
   "releases": [
+    {
+      "version": "0.3.24",
+      "notes": "JSON-Geraeteprofile mit lokalem Import und Export, Vorlagen aus GitHub. Konfigurierbare GPIO-Zuordnung und Polaritaet. Die zugeordnete GPIO-Status-LED bleibt nach dem Start aus.",
+      "images": {
+        "APP-ONLY": {
+          "url": "https://cloudwerft-arch.github.io/firmware-downloads/knx-light/releases/0.3.24/KNX-Light-v0.3.24-ESP32C3-APP-ONLY.bin",
+          "bytes": 1398880,
+          "sha256": "7c48f4cfb07beb212b31ce2f613c28b221a84079f01811e5067ea7b5c2f6f6ae"
+        },
+        "RECOVERY": {
+          "url": "https://cloudwerft-arch.github.io/firmware-downloads/knx-light/releases/0.3.24/KNX-Light-v0.3.24-ESP32C3-RECOVERY.bin",
+          "bytes": 747264,
+          "sha256": "3629ca4f20848a0cd8a6de3c02c2d6058a66428020c9072c1875e6b1479a8091"
+        }
+      },
+      "zip": "https://cloudwerft-arch.github.io/firmware-downloads/knx-light/releases/0.3.24/KNX-Light-v0.3.24-ESP32C3-WEB-UPDATE.zip",
+      "zip_bytes": 2150908,
+      "zip_sha256": "4617bec9f15e6138313d2f8b68e64f91df8628fecf75e0a642a40813428021de"
+    },
     {
       "version": "0.3.23",
       "notes": "Gemeinsame GitHub-Firmware-Ablage mit passender ZIP-Medientyppruefung; schwarze Lampenkontur als Browsericon. Direkter Umstieg aus 0.3.21. Alle bisherigen Funktionen bleiben enthalten.",

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "profiles": [
+    {
+      "name": "IoTorero / Athom RGBCCT ESP32-C3",
+      "profile": {
+        "schema": 1,
+        "target": "esp32c3-tasmota-4mb",
+        "pwm": {
+          "r": 5,
+          "g": 6,
+          "b": 3,
+          "ww": 7,
+          "cw": 4
+        },
+        "pwmActiveLow": false,
+        "statusLed": {
+          "gpio": 8,
+          "activeLow": true
+        }
+      }
+    }
+  ]
+}
