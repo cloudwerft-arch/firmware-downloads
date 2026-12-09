@@ -14,10 +14,7 @@
           "cw": 4
         },
         "pwmActiveLow": false,
-        "statusLed": {
-          "gpio": 8,
-          "activeLow": true
-        }
+        "statusLed": null
       }
     }
   ]
