@@ -16,7 +16,7 @@
         "pwmActiveLow": false,
         "statusLed": {
           "gpio": 8,
-          "activeLow": false
+          "activeLow": true
         }
       }
     }
