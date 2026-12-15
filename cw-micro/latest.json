@@ -3,7 +3,7 @@
   "product": "CW-Micro",
   "chip": "esp32",
   "layout": "olimex-poe-min-spiffs-v1",
-  "version": "0.2.55",
-  "bytes": 1239120,
-  "sha256": "8684947bab9fb8f7b87d5331af66d1957e7f9db23aa2b856120bad3d9e8dabf0"
+  "version": "0.2.56",
+  "bytes": 1239472,
+  "sha256": "80785a75210cd4dcda9d8a1817a279ef84fa89c109a745cca857800b080629c4"
 }
