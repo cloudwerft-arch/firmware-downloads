@@ -3,21 +3,21 @@
   "product": "KNX-Light",
   "chip": "esp32c3",
   "layout": "tasmota-4mb-v1",
-  "version": "0.3.26",
+  "version": "0.3.28",
   "format": "web-update-zip",
-  "url": "https://cloudwerft-arch.github.io/firmware-downloads/knx-light/releases/0.3.26/KNX-Light-v0.3.26-ESP32C3-WEB-UPDATE.zip",
-  "size": 2175884,
-  "sha256": "4189638c002ac4de6446dcc8d46e1216551fa58afcb414dad79eb41346e4e8fe",
+  "url": "https://cloudwerft-arch.github.io/firmware-downloads/knx-light/releases/0.3.28/KNX-Light-v0.3.28-ESP32C3-WEB-UPDATE.zip",
+  "size": 2182588,
+  "sha256": "d568ec926175fe14103444114db354dd73c050be417fbe218dcdad28b3b77254",
   "images": {
     "APP-ONLY": {
-      "url": "https://cloudwerft-arch.github.io/firmware-downloads/knx-light/releases/0.3.26/KNX-Light-v0.3.26-ESP32C3-APP-ONLY.bin",
-      "bytes": 1423856,
-      "sha256": "9a8298e9df2ce408d385c71f68264234a92ed5c1546957e623cdbca7fbdec80d"
+      "url": "https://cloudwerft-arch.github.io/firmware-downloads/knx-light/releases/0.3.28/KNX-Light-v0.3.28-ESP32C3-APP-ONLY.bin",
+      "bytes": 1428800,
+      "sha256": "3c663c3c131a1922a85e00be7cc41528fdaba8888d059b51bd4d50bd42e033ba"
     },
     "RECOVERY": {
-      "url": "https://cloudwerft-arch.github.io/firmware-downloads/knx-light/releases/0.3.26/KNX-Light-v0.3.26-ESP32C3-RECOVERY.bin",
-      "bytes": 747264,
-      "sha256": "1500d6964150d430f108f59c8b4800afd8d76a0863a226504f61122f85bddba9"
+      "url": "https://cloudwerft-arch.github.io/firmware-downloads/knx-light/releases/0.3.28/KNX-Light-v0.3.28-ESP32C3-RECOVERY.bin",
+      "bytes": 749024,
+      "sha256": "f2924b6a9b24094a1d4301c0014058cfb34c57058be611d1c37df1d8114c261f"
     }
   }
 }

@@ -3,8 +3,27 @@
   "product": "KNX-Light",
   "chip": "esp32c3",
   "layout": "tasmota-4mb-v1",
-  "latest": "0.3.26",
+  "latest": "0.3.28",
   "releases": [
+    {
+      "version": "0.3.28",
+      "notes": "Lokale Geräte-API v1 und CloudWerft-Discovery für den Netzwerk-Scanner.",
+      "images": {
+        "APP-ONLY": {
+          "url": "https://cloudwerft-arch.github.io/firmware-downloads/knx-light/releases/0.3.28/KNX-Light-v0.3.28-ESP32C3-APP-ONLY.bin",
+          "bytes": 1428800,
+          "sha256": "3c663c3c131a1922a85e00be7cc41528fdaba8888d059b51bd4d50bd42e033ba"
+        },
+        "RECOVERY": {
+          "url": "https://cloudwerft-arch.github.io/firmware-downloads/knx-light/releases/0.3.28/KNX-Light-v0.3.28-ESP32C3-RECOVERY.bin",
+          "bytes": 749024,
+          "sha256": "f2924b6a9b24094a1d4301c0014058cfb34c57058be611d1c37df1d8114c261f"
+        }
+      },
+      "zip": "https://cloudwerft-arch.github.io/firmware-downloads/knx-light/releases/0.3.28/KNX-Light-v0.3.28-ESP32C3-WEB-UPDATE.zip",
+      "zip_bytes": 2182588,
+      "zip_sha256": "d568ec926175fe14103444114db354dd73c050be417fbe218dcdad28b3b77254"
+    },
     {
       "version": "0.3.26",
       "notes": "Status LED: eigener Schiebeschalter im LED-Reiter, schaltet sofort und speichert die Stellung. Fuer IoTorero GPIO8 erst nach ausdruecklicher Bedienung.",
