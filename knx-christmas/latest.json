@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "product": "KNX-Christmas",
+  "chip": "esp8266",
+  "layout": "1m64",
+  "device": "sonoff-basic",
+  "version": "0.1.2",
+  "format": "bin",
+  "url": "https://cloudwerft-arch.github.io/firmware-downloads/knx-christmas/releases/0.1.2/KNX-Christmas-v0.1.2-sonoff-basic.bin",
+  "size": 352992,
+  "sha256": "05d4e4086d1bfc643abbead5fe838e0e762a125c849f7fb19e6956cf4e4c9ad3"
+}
