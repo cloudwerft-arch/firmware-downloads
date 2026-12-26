@@ -1,0 +1,1 @@
+598a353dcd03784ccdde94b05bb11552953743a430b476a8051f0fdd2ba0baff  KNX-Christmas-v0.1.3-sonoff-basic.bin
