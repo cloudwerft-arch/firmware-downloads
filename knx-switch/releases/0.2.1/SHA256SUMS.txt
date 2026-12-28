@@ -1,0 +1,1 @@
+593bf78f0cdff1976fb45302e2459a0370dbc7186b66f9eac79ff4af1f486160  KNX-Switch-v0.2.1-sonoff-basic.bin

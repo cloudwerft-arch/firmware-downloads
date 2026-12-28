@@ -4,9 +4,9 @@
   "chip": "esp8266",
   "layout": "1m64",
   "device": "sonoff-basic",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "format": "bin",
-  "url": "https://cloudwerft-arch.github.io/firmware-downloads/knx-switch/releases/0.2.0/KNX-Switch-v0.2.0-sonoff-basic.bin",
-  "size": 380256,
-  "sha256": "6431794d2ea38be748a1bbbfa762b594670648114b1ba9020adc65016e95f7bf"
+  "url": "https://cloudwerft-arch.github.io/firmware-downloads/knx-switch/releases/0.2.1/KNX-Switch-v0.2.1-sonoff-basic.bin",
+  "size": 381440,
+  "sha256": "593bf78f0cdff1976fb45302e2459a0370dbc7186b66f9eac79ff4af1f486160"
 }
